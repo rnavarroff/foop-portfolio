@@ -83,7 +83,6 @@ Am I more sure or less sure about taking CS or IT? Did I start thinking about an
 
 Pre-CS helped me become more certain about taking BS Computer Science as my college course because this subject gave me a better understanding about how really programming works, and problem solving. Although there are challenges I faced during taking this subject, I can tell that those challenges I faced and solved along the way, helped me improve my programming skills. As long as I continue to learn about programming, not afraid to make mistakes and always think positive, I think I can maintain this learning and use it for my future career.
 
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
 
 ### My advice to an incoming Grade 11 Pre-CS
 I think my advice for the incoming Grade 11 Pre-CS students is, always be patient and never be afraid to make mistakes. Programming can be challenging especially if you're like me, entering computer studies pathway that doesn't have enough background about programming, there will be times you struggle to understand the lessons. However, do not let these challenges discourage you. As long as you take time on understanding the lesson, practice a lot of programming problem whenever you can and not afraid to ask for help if you're having a hard time, I think you can gradually improve your programming skills and become more confident in what you do.
