@@ -10,8 +10,7 @@
 
 ## About Me
 
-Hi! I'm Rex. I'm very curious and interested about programming like how do they work and its process that's why I am planning to take Computer Science as my major in College. 
-
+Hi! I'm Rex. I am very curious and interested about programming like how do they work and its process that's why I am planning to take Computer Science as my major in College. 
 
 ---
 
@@ -50,8 +49,6 @@ There were two programs that almost made me give up, the Hands-On and Grade Clas
 
 ## What I Learned in Each Topic
 
-Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
-
 ### Topic 1: Java Basics
 - **What I learned:** I discovered that programming starts with learning the fundamentals and understanding on how to communicate instructions using proper syntax and commands. I also realize that small mistake can really affect the whole code, so it taught me to be more careful.
 - **What was hard, and what helped:** The Samal Day-trip activity was challenging for me at that time because i had to apply all of the java basics I learned and by reading and understanding the problem helped me to solved the activity problem.
@@ -82,8 +79,11 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
+Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
+
 Pre-CS helped me become more certain about taking BS Computer Science as my college course because this subject gave me a better understanding about how really programming works, and problem solving. Although there are challenges I faced during taking this subject, I can tell that those challenges I faced and solved along the way, helped me improve my programming skills. As long as I continue to learn about programming, not afraid to make mistakes and always think positive, I think I can maintain this learning and use it for my future career.
 
+> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
 
 ### My advice to an incoming Grade 11 Pre-CS
-I think my advice for the incoming Grade 11 Pre-CS students is, always be patient and never be afraid to make mistakes. Programming can be challenging especially if you're like me, entering computer studies pathway that doesn't have enough background about programming, there will be times you struggle to understand the lessons. However, do not let these challenges discourage you. As long as you take time on understanding the lesson, practice a lot of programming problem whenever you can and not afraid to ask for help if you're having a hard time, I think you can  
+I think my advice for the incoming Grade 11 Pre-CS students is, always be patient and never be afraid to make mistakes. Programming can be challenging especially if you're like me, entering computer studies pathway that doesn't have enough background about programming, there will be times you struggle to understand the lessons. However, do not let these challenges discourage you. As long as you take time on understanding the lesson, practice a lot of programming problem whenever you can and not afraid to ask for help if you're having a hard time, I think you can gradually improve your programming skills and become more confident in what you do.
