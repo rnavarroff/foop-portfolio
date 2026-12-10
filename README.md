@@ -52,15 +52,6 @@ There were two programs that almost made me give up, the Hands-On and Grade Clas
 
 Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
 
-
-
-
-
-5. Inheritance
-- I learned that classes can share characteristic and behaviors through inheritance.
-- I also realized that inheritance can make it possible to build parent class and child class without having to start everything from scratch.
-- This topic helped me to understand how different classes can be connected  while keeping their own features and functions. 
-
 ### Topic 1: Java Basics
 - **What I learned:** I discovered that programming starts with learning the fundamentals and understanding on how to communicate instructions using proper syntax and commands. I also realize that small mistake can really affect the whole code, so it taught me to be more careful.
 - **What was hard, and what helped:** The Samal Day-trip activity was challenging for me at that time because i had to apply all of the java basics I learned and by reading and understanding the problem helped me to solved the activity problem.
