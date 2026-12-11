@@ -52,12 +52,12 @@ There were two programs that almost made me give up, the Hands-On and Grade Clas
 ### Topic 1: Java Basics
 - **What I learned:** I discovered that programming starts with learning the fundamentals and understanding on how to communicate instructions using proper syntax and commands. I also realize that small mistake can really affect the whole code, so it taught me to be more careful.
 - **What was hard, and what helped:** The Samal Day-trip activity was challenging for me at that time because i had to apply all of the java basics I learned and by reading and understanding the problem helped me to solved the activity problem.
-- **My best program here:** [link to the file](01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)/Navarro.java)
+- **My best program here:** [Samal Day Trip Budget](01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)/Navarro.java)
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned that programs follow paths depending on the conditions stated and it can be repeated easily using loop statements. I also realized that programming really involves critical thinking about how should the code or a program behave.
 - **What was hard, and what helped:** The E-Wallet activity was also challenging for me because i had to combine my skills in looping and conditional statement to handle different transactions and the trial and error helped me to solved this activity.
-- **My best program here:** [link to the file](02-Control-Structures)
+- **My best program here:** [E-Wallet](02-Control-Structures/Looping%20Statements/E-Wallet%20Program/Navarro.java)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to create and call methods to perform a specific task and use arrays to store many values in just one variable. I also realized that methods can help avoid repeating the same instruction or command, through this, organizing makes my programming easier.
