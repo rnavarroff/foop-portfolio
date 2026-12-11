@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm Rex. I am very curious and interested about programming like how do they work and its process that's why I am planning to take Computer Science as my major in College. 
+Hi! I'm Rex. I am very curious and interested about programming, like how do they work and its process, that's why I am planning to take Computer Science as my major in College. 
 
 ---
 
