@@ -67,12 +67,12 @@ There were two programs that almost made me give up, the Hands-On and Grade Clas
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how to group information and functions into classes and use them to another object to access and collaborate the functions in that class. I also realized that classes and objects help me give a clear structure, which make it easier for me to understand how different parts are connected.
 - **What was hard, and what helped:** The School Coop Item activity was also another challenge for me because at first, I didn't know how to put instruction for asking for a new price and print it again and through trial and error, it helped me to solved this activity problem.
-- **My best program here:** [link to the file](04-Classes-and-Objects/School%20Coop%20Item/Navarro.java)
+- **My best program here:** [School Coop Item](04-Classes-and-Objects/School%20Coop%20Item/Navarro.java)
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned that classes can share characteristic and behaviors through inheritance. I also realized that inheritance can make it possible to build parent class and child class without having to start everything from scratch.
 - **What was hard, and what helped:** The School Coop Inheritance activity was also challenging for me because I'm having a hard time to set the size of the shirt and to solved this problem, I looked back at the topic of control structure specifically switch case to solve the activity problem.
-- **My best program here:** [link to the file](05-Inheritance/School%20Coop%20Item%20(Inheritance)/CoopItem.java)
+- **My best program here:** [School Coop Inheritance](05-Inheritance/School%20Coop%20Item%20(Inheritance)/CoopItem.java)
 
 ---
 
